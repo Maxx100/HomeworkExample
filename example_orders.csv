@@ -1,0 +1,11 @@
+order_id,customer_id,amount,status
+1,C001,1200,paid
+2,C002,800,paid
+3,C001,500,cancelled
+4,C003,1300,paid
+5,C002,400,refunded
+6,C003,700,paid
+7,C001,200,paid
+8,C004,1500,paid
+9,C002,900,paid
+10,C004,100,paid
